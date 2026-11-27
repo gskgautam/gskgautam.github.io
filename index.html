@@ -1,894 +1,416 @@
-<!DOCTYPE html>
-<html lang="en">
-
-
+<!doctype html>
+<html lang="en" data-theme="day">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gautam Siddharth Kashyap · LLM Alignment &amp; NLP</title>
+  <meta name="description" content="Gautam Siddharth Kashyap: PhD researcher at Macquarie University and 2026 Google PhD Fellow in NLP, working on aligning large language models with human preferences and values.">
+  <meta name="author" content="Gautam Siddharth Kashyap">
+  <meta property="og:title" content="Gautam Siddharth Kashyap · LLM Alignment & NLP">
+  <meta property="og:description" content="PhD researcher at Macquarie University and 2026 Google PhD Fellow in NLP. Aligning language models before they go wrong.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gskgautam.github.io/">
+  <meta name="theme-color" content="#f6b98a">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply saved / system theme before paint
+    (function () {
+      var t = localStorage.getItem('gsk-theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'day';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+<a class="skip" href="#education">Skip to content</a>
 
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#000" />
-  <meta name="description"
-    content="Gautam Siddharth Kashyap | Portfolio, Visit and know about me & my projects/designs. I value simple content structure, clean design patterns, and thoughtful interactions." />
-  <meta name="keywords" 
-      content="gautam kashyap, gautam kashyap portfolio, Gautam Siddharth Kashyap Portfolio, gskgautam, gautam kashyap site, Gautam Kashyap site, gautam kashyap me, gautam kashyap web, gautam kashyap github, gskgautam site, gskgautam uiverse, uiverse, gautam kashyap uiverse, gautam kashyap frontend developer, frontend developer, gautam kashyap delhi, gautam delhi">
-  <meta name="author" content="Gautam Siddharth Kashyap" />
-  
-  <!-- **** IMPORTANT: ADD AFTER  PRODUCTION  PREVIEW **** -->
-  
-  <meta property="og:title" content="Gautam Siddharth Kashyap | Portfolio" />
-  <meta property="og:description"
-    content="Hi! My name is Gautam. I am a passionate research scholar with expertise in real-world optimization, metaheuristics, and advanced AI methodologies. Dedicated to developing innovative solutions, my work bridges academia and industry in agriculture, healthcare, and security." />
+<!-- ============================== HERO ============================== -->
+<header class="hero" id="home">
+  <svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="false" role="img" aria-labelledby="scene-title">
+    <title id="scene-title">An illustrated journey from New Delhi to Sydney, with pins for each milestone</title>
+    <defs>
+      <linearGradient id="g-sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" class="sky-top"/><stop offset=".55" class="sky-mid"/><stop offset="1" class="sky-hor"/>
+      </linearGradient>
+      <linearGradient id="g-sea" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" class="sea-top"/><stop offset="1" class="sea-bot"/>
+      </linearGradient>
+      <radialGradient id="g-glow">
+        <stop offset="0" class="glow-in"/><stop offset="1" class="glow-out"/>
+      </radialGradient>
+      <radialGradient id="g-screen">
+        <stop offset="0" stop-color="#bfe3ff" stop-opacity=".9"/><stop offset="1" stop-color="#bfe3ff" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="f-soft"><feGaussianBlur stdDeviation="6"/></filter>
+    </defs>
 
-  <meta property="og:url" content="https://anasazeez.github.io" />
-  <meta property="og:site_name" content="Gautam Siddharth Kashyap Portfolio" />
+    <!-- sky -->
+    <rect y="-700" width="1600" height="1600" fill="url(#g-sky)"/>
+    <g class="stars">
+      <circle cx="180" cy="-300" r="1.4"/><circle cx="560" cy="-420" r="1.2"/><circle cx="940" cy="-200" r="1.6"/>
+      <circle cx="1300" cy="-380" r="1.1"/><circle cx="420" cy="-80" r="1.3"/><circle cx="1120" cy="-60" r="1.2"/>
+      <circle cx="120" cy="90" r="1.6"/><circle cx="260" cy="160" r="1.2"/><circle cx="380" cy="60" r="1.8"/>
+      <circle cx="520" cy="130" r="1.1"/><circle cx="640" cy="70" r="1.5"/><circle cx="760" cy="180" r="1.2"/>
+      <circle cx="880" cy="95" r="1.9"/><circle cx="990" cy="150" r="1.1"/><circle cx="1080" cy="60" r="1.4"/>
+      <circle cx="1320" cy="120" r="1.3"/><circle cx="1440" cy="70" r="1.7"/><circle cx="1540" cy="170" r="1.2"/>
+      <circle cx="200" cy="260" r="1"/><circle cx="700" cy="270" r="1.1"/><circle cx="1500" cy="290" r="1"/>
+      <circle cx="460" cy="230" r="1.3"/><circle cx="1000" cy="250" r="1"/><circle cx="1230" cy="210" r="1.5"/>
+    </g>
+    <g class="celestial" data-depth="0.15">
+      <circle cx="1190" cy="250" r="120" fill="url(#g-glow)"/>
+      <circle class="orb" cx="1190" cy="250" r="46"/>
+      <circle class="moon-cut" cx="1210" cy="238" r="40"/>
+    </g>
+    <g class="clouds" data-depth="0.25">
+      <ellipse cx="300" cy="210" rx="120" ry="18"/><ellipse cx="360" cy="196" rx="70" ry="16"/>
+      <ellipse cx="900" cy="150" rx="150" ry="16"/><ellipse cx="960" cy="138" rx="80" ry="14"/>
+      <ellipse cx="1420" cy="330" rx="110" ry="14"/>
+    </g>
 
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:site" content="@gautamSkashyap" />
-  <meta name="twitter:title" content="Gautam Siddharth Kashyap | Portfolio" />
-  <meta name="twitter:description"
-  content="Hi! My name is Gautam. I’m a research scholar and AI enthusiast, passionate about real-world optimization and machine learning. Explore my work to see how I merge innovative thinking, data-driven insights, and practical solutions to tackle challenging problems. I value clear communication, thoughtful experimentation, and purposeful design in all my projects." />
-  
-  <!-- **** IMPORTANT: ADD AFTER  PRODUCTION  PREVIEW **** -->
-  
-  <title>Gautam Siddharth Kashyap | Portfolio</title>
-  
-  <!-- aos cdn -->
-  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-  <!-- stylesheet -->
-  <link rel="stylesheet" href="style.css" />
-  <!-- google fonts-->
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Passions+Conflict&family=Orbitron&family=Fira+Code&family=Six+Caps" />
-<style>
-  /* Add this CSS to push the landing page content below the fixed navbar */
-  .landing-page-container {
-    margin-top: 80px; /* Adjust this value as needed */
-  }
-</style>
+    <!-- far mountains -->
+    <g data-depth="0.35">
+      <path class="mount-far" d="M0 560 L120 470 L210 520 L330 430 L450 520 L560 470 L700 545 L820 480 L940 540 L1060 470 L1180 530 L1300 460 L1420 520 L1520 480 L1600 520 L1600 620 L0 620 Z"/>
+      <path class="mount-near" d="M0 600 L160 520 L300 580 L420 540 L560 600 L700 560 L860 610 L1000 560 L1140 610 L1280 560 L1440 600 L1600 560 L1600 640 L0 640 Z"/>
+    </g>
 
+    <!-- sea -->
+    <rect y="610" width="1600" height="290" fill="url(#g-sea)"/>
+    <g class="shimmer">
+      <path d="M980 660 h120 M1020 690 h90 M1060 720 h140 M1000 760 h80 M1140 800 h110 M560 700 h90 M640 740 h60 M300 820 h100"/>
+    </g>
 
+    <!-- small islands for remote roles -->
+    <g data-depth="0.5">
+      <path class="land2" d="M500 616 q60 -40 120 0 z"/>
+      <path class="land2" d="M760 600 q70 -46 140 0 z"/>
+    </g>
 
-  
-<body class="body">
-  
-  <noscript>Allow Javascript</noscript>
+    <!-- Left: New Delhi -->
+    <g data-depth="0.6">
+      <path class="land" d="M0 590 Q140 560 260 580 T500 640 L520 900 L0 900 Z"/>
+      <g class="city">
+        <!-- arch monument -->
+        <path d="M232 580 v-92 h70 v92 h-18 v-48 a17 17 0 0 0 -34 0 v48 z"/>
+        <rect x="226" y="482" width="82" height="10"/>
+        <rect x="244" y="470" width="46" height="12"/>
+        <!-- domes & minaret -->
+        <path d="M70 588 v-38 h60 v38 z M100 520 a30 30 0 0 1 30 30 h-60 a30 30 0 0 1 30 -30 z"/>
+        <rect x="140" y="500" width="10" height="88"/><path d="M138 500 l7 -14 l7 14 z"/>
+        <path d="M330 592 v-30 h70 v30 z M365 530 a35 34 0 0 1 35 32 h-70 a35 34 0 0 1 35 -32 z"/>
+        <rect x="410" y="560" width="40" height="40"/><rect x="18" y="566" width="40" height="26"/>
+      </g>
+      <g class="windows">
+        <rect x="80" y="562" width="5" height="7"/><rect x="96" y="562" width="5" height="7"/><rect x="112" y="562" width="5" height="7"/>
+        <rect x="342" y="572" width="5" height="7"/><rect x="360" y="572" width="5" height="7"/><rect x="380" y="572" width="5" height="7"/>
+        <rect x="418" y="570" width="5" height="7"/><rect x="432" y="582" width="5" height="7"/><rect x="26" y="574" width="5" height="7"/>
+      </g>
+    </g>
 
-  <header>
-    <div class="cursor-inner" id="cursor-inner"></div>
-    <div class="cursor-outer" id="cursor-outer"></div>
+    <!-- Right: Sydney -->
+    <g data-depth="0.6">
+      <path class="land" d="M1080 640 Q1200 600 1330 620 T1600 600 L1600 900 L1060 900 Z"/>
+      <g class="city">
+        <!-- harbour bridge -->
+        <path class="bridge" d="M1100 628 Q1230 520 1360 628" fill="none" stroke-width="7"/>
+        <path class="bridge" d="M1100 628 Q1230 550 1360 628" fill="none" stroke-width="3"/>
+        <rect x="1086" y="600" width="18" height="34"/><rect x="1356" y="600" width="18" height="34"/>
+        <rect x="1090" y="622" width="280" height="6"/>
+        <!-- sails -->
+        <path class="sail" d="M1400 640 q10 -70 60 -86 q-22 40 -18 86 z"/>
+        <path class="sail" d="M1436 640 q8 -54 52 -66 q-18 30 -14 66 z"/>
+        <path class="sail" d="M1470 640 q8 -40 42 -48 q-14 22 -10 48 z"/>
+        <rect x="1392" y="638" width="140" height="8"/>
+        <rect x="1540" y="560" width="26" height="80"/><rect x="1570" y="586" width="30" height="54"/>
+      </g>
+      <g class="windows">
+        <rect x="1546" y="572" width="5" height="7"/><rect x="1556" y="590" width="5" height="7"/><rect x="1546" y="608" width="5" height="7"/>
+        <rect x="1578" y="598" width="5" height="7"/><rect x="1588" y="614" width="5" height="7"/>
+      </g>
+    </g>
 
-    <div class="navbar" id="navbar">
-      
-      
-      <div class="navbar-tabs" id="navbar-tabs">
-        <ul class="navbar-tabs-ul">
-          
+    <!-- journey path -->
+    <path id="journey-path" class="route" d="M180 600 C260 560 330 560 395 566 S520 540 560 588 S720 520 830 570 S1100 600 1250 632 S1380 510 1400 478" fill="none"/>
+    <g class="plane">
+      <path d="M-10 -6 L14 0 L-10 6 L-5 0 Z"/>
+      <animateMotion dur="14s" repeatCount="indefinite" rotate="auto"><mpath href="#journey-path"/></animateMotion>
+    </g>
 
-          <li class="about navbar-tabs-li" data-aos="fade-down" data-aos-delay="300">
-         <a href="#about" aria-label="about menu button">
-           &#60;/AboutMe&#62;
-            </a>
-            </li>
+    <!-- foreground ledge with the researcher -->
+    <g data-depth="0.9">
+      <path class="ledge" d="M0 900 L0 760 Q120 720 260 740 Q380 756 470 820 L520 900 Z"/>
+      <g class="person" transform="translate(250 700)">
+        <circle cx="0" cy="-58" r="13" class="skin"/>
+        <path class="hair" d="M-13 -60 a13 13 0 0 1 26 -2 q-6 -10 -14 -8 q-8 -1 -12 10 z"/>
+        <path class="shirt" d="M-18 -44 q18 -8 36 0 l6 40 h-48 z"/>
+        <path class="pants" d="M-24 -4 h56 l26 30 h-14 l-20 -18 h-48 z"/>
+        <rect class="laptop" x="14" y="-26" width="34" height="22" rx="2" transform="skewX(-12)"/>
+        <ellipse class="screen-glow" cx="34" cy="-18" rx="44" ry="30" fill="url(#g-screen)"/>
+      </g>
+      <g class="lantern" transform="translate(110 742)">
+        <rect x="-2" y="-46" width="4" height="46" class="post"/>
+        <circle cx="0" cy="-52" r="9" class="bulb"/>
+        <circle cx="0" cy="-52" r="34" fill="url(#g-glow)" class="bulb-glow"/>
+      </g>
+    </g>
 
-          <li class="education" class="navbar-tabs-li" data-aos="fade-down" data-aos-delay="500">
-            <a href="#education" aria-label="education menu button">
-              &#60;/Education&#62;
-            </a>
-          </li>
-          <li class="experience" class="navbar-tabs-li" data-aos="fade-down" data-aos-delay="500">
-            <a href="#experience" aria-label="experience menu button">
-              &#60;/Experience&#62;
-            </a>
-          </li>
-          
+    <!-- pins are injected here by app.js -->
+    <g id="pins"></g>
+  </svg>
 
-          <li class="publications" class="navbar-tabs-li" data-aos="fade-down" data-aos-delay="700">
-            <a href="#publications-dropdown" aria-label="publications menu button">
-              &#60;/Publications&#62;
-            </a>
-          </li>
-          <li class="reviewer" class="navbar-tabs-li" data-aos="fade-down" data-aos-delay="700">
-            <a href="#reviewer" aria-label="reviewer menu button">
-              &#60;/Reviewer&#62;
-            </a>
-          </li>
-          <li class="Certification" class="navbar-tabs-li" data-aos="fade-down" data-aos-delay="500">
-            <a href="#Certification" aria-label="certification menu button">
-              &#60;/Certifications&#62;
-            </a>
-          </li>
-          <li class="honours&awards" class="navbar-tabs-li" data-aos="fade-down" data-aos-delay="500" style = "white-space: nowrap;" >
-            <a href="#honours&awards" aria-label="honours&awards menu button">
-              &#60;/Honours & Awards&#62;
-            </a>
-          </li>
-          
-          
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="wave" aria-hidden="true">👋</span> Hey, I'm Gautam</p>
+    <h1>Aligning language models <em>before they go wrong.</em></h1>
+    <p class="lede">PhD researcher at Macquarie University, Sydney &middot; 2026 Google PhD Fellow in Natural Language Processing.</p>
+  </div>
+
+  <div class="hero-tools">
+    <a class="chip-link" href="https://scholar.google.com/citations?user=p8cdsVoAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+    <button class="pill" id="tour-btn" type="button"><span class="dot"></span>Take the tour</button>
+    <button class="pill" id="theme-btn" type="button" aria-label="Toggle day and night"><span class="theme-icon" aria-hidden="true"></span><span class="theme-label">Night</span></button>
+  </div>
+
+  <div class="pin-card" id="pin-card" role="dialog" aria-live="polite" hidden>
+    <button class="pin-card-close" type="button" aria-label="Close">&times;</button>
+    <p class="pin-card-when"></p>
+    <h3 class="pin-card-title"></h3>
+    <p class="pin-card-body"></p>
+    <div class="pin-card-nav" hidden>
+      <span class="pin-card-step"></span>
+      <button type="button" class="tour-prev" aria-label="Previous stop">&larr;</button>
+      <button type="button" class="tour-next" aria-label="Next stop">&rarr;</button>
+    </div>
+  </div>
+
+  <a class="scroll-cue" href="#education">scroll to explore</a>
+</header>
+
+<main>
+<!-- ============================== EDUCATION ============================== -->
+<section id="education" class="section">
+  <div class="wrap">
+    <p class="kicker">01 &middot; Education</p>
+    <h2>From New Delhi to Sydney</h2>
+
+    <ol class="timeline">
+      <li>
+        <span class="tl-year">2025–28</span>
+        <div class="tl-card">
+          <h3>PhD in Computer Science</h3>
+          <p class="tl-org">Macquarie University, Sydney, Australia &middot; QS world ranking 138</p>
+          <p>February 2025 – February 2028 (expected). Thesis: <em>Aligning Large Language Models with Human Preferences and Values</em>, supervised by Dr Usman Naseem and Prof Mark Dras.</p>
+        </div>
+      </li>
+      <li>
+        <span class="tl-year">2021–23</span>
+        <div class="tl-card">
+          <h3>Master of Computer Applications (MCA)</h3>
+          <p class="tl-org">Jamia Hamdard, New Delhi, India</p>
+          <p>GPA 4.06 / 5.0 (80.31%). Thesis: <em>Optimizing Artificial Neural Network Training using Metaheuristics: A Comparative Study of PSO, Genetic Algorithms, and PSO-SGD</em>.</p>
+        </div>
+      </li>
+      <li>
+        <span class="tl-year">2018–21</span>
+        <div class="tl-card">
+          <h3>BSc Computer Science</h3>
+          <p class="tl-org">Jamia Hamdard, New Delhi, India</p>
+          <p>GPA 4.25 / 5.0 (85.5%), <strong>1st rank</strong>. Thesis: <em>Vehicle routing optimization for supply chain management solved using RWPSO</em>.</p>
+        </div>
+      </li>
+      <li>
+        <span class="tl-year">2017–18</span>
+        <div class="tl-card">
+          <h3>Certificate in Software Testing</h3>
+          <p class="tl-org">TTE Delhi (WCSC), New Delhi, India</p>
+          <p>GPA 3.88 / 5.0 (77.77%).</p>
+        </div>
+      </li>
+      <li>
+        <span class="tl-year">2014–17</span>
+        <div class="tl-card">
+          <h3>A-Levels (12th) and O-Levels (10th), CBSE Board</h3>
+          <p class="tl-org">Vandana International School, New Delhi, India</p>
+          <p>12th: GPA 3.41 / 5.0 (68.33%) in Physics, Chemistry, Biology and Mathematics. 10th: GPA 3.82 / 5.0 (76.44%) in Science and Mathematics.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================== EXPERIENCE ============================== -->
+<section id="work" class="section alt">
+  <div class="wrap">
+    <p class="kicker">02 &middot; Experience</p>
+    <h2>Where I've worked</h2>
+    <div class="jobs">
+      <article class="job"><p class="job-when">Jul – Sep 2026</p><h3>ML Researcher</h3><p class="job-org">Algoverse AI Research &middot; remote</p><p>Led research teams from problem selection in NLP and LLM alignment through experiments to publication-ready papers for venues such as NeurIPS, ACL and EMNLP.</p></article>
+      <article class="job"><p class="job-when">Jul – Nov 2026</p><h3>Teaching Assistant, Data Science (COMP2200/6200)</h3><p class="job-org">Macquarie University</p><p>Taught practical sessions on visualisation, regression, classification, clustering and model evaluation with real-world datasets.</p></article>
+      <article class="job"><p class="job-when">Aug – Oct 2024</p><h3>Research Assistant</h3><p class="job-org">Tech Mahindra (Americas) &middot; remote</p><p>Pre-trained models, FCNs and CNNs for audio deepfake detection; extended the work to GANs and synthetic-data ethics.</p></article>
+      <article class="job"><p class="job-when">Apr – Jul 2024</p><h3>Research Assistant</h3><p class="job-org">Microsoft &middot; remote</p><p>Reviewed 22 MLOps papers and mapped LLM applications in fitness, urban planning, climate and disaster management.</p></article>
+      <article class="job"><p class="job-when">Mar 2023 – Mar 2024</p><h3>Research Assistant</h3><p class="job-org">IIIT Delhi</p><p>Audio deepfake analysis with XVector, UniSpeech and XLSR; built detection tools with PhD students.</p></article>
+      <article class="job"><p class="job-when">Jun 2021 – Jun 2023</p><h3>Research Assistant</h3><p class="job-org">University of Stirling &middot; remote</p><p>Two years of collaboration on metaheuristics and machine learning.</p></article>
+      <article class="job"><p class="job-when">Oct 2021 – Feb 2025</p><h3>Freelance Researcher</h3><p class="job-org">Upwork</p><p>Top Rated in research paper writing, 100% job success across 92 projects.</p></article>
+      <article class="job"><p class="job-when">Feb – Jun 2018</p><h3>Intern Web Developer</h3><p class="job-org">Recon AppMagic, New Delhi</p><p>Co-built a secure, interactive website with surveys, contests and donation forms.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== RESEARCH INTERESTS ============================== -->
+<section id="research" class="section">
+  <div class="wrap">
+    <p class="kicker">03 &middot; Research Interests</p>
+    <h2>What I work on</h2>
+    <div class="interests">
+      <div class="interest"><span aria-hidden="true">💬</span>NLP</div>
+      <div class="interest"><span aria-hidden="true">⚖️</span>AI Alignment</div>
+      <div class="interest"><span aria-hidden="true">🧭</span>Metaheuristic Optimization</div>
+      <div class="interest"><span aria-hidden="true">🖼️</span>Multimodal Analysis</div>
+      <div class="interest"><span aria-hidden="true">🔐</span>Secure Computing</div>
+    </div>
+    <p class="section-lede">My PhD asks how large language models can stay helpful, harmless and honest (HHH) at the same time. I study why alignment breaks, from catastrophic forgetting and mis-routed experts to reward misattribution, and design methods and benchmarks, in English, multilingual and multimodal settings, that make alignment more reliable and controllable.</p>
+
+    <div class="scholar-card">
+      <div>
+        <h3>Publications</h3>
+        <p>My publication list grows often, so the complete and up-to-date version lives on Google Scholar.</p>
+      </div>
+      <a class="btn primary" href="https://scholar.google.com/citations?user=p8cdsVoAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">View on Google Scholar ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== HONOURS ============================== -->
+<section id="honours" class="section alt">
+  <div class="wrap">
+    <p class="kicker">04 &middot; Honours &amp; Awards</p>
+    <h2>Recognition</h2>
+    <ul class="awards">
+      <li class="star"><p><strong>Google PhD Fellowship in Natural Language Processing (NLP)</strong></p><span>2026</span></li>
+      <li><p><strong>Outstanding Reviewer</strong>, EMNLP 2026</p><span>2026</span></li>
+      <li><p><strong>Top Reviewer</strong>, NeurIPS 2026</p><span>2026</span></li>
+      <li><p><strong>Kingston AI Group Travel Grant</strong> (about AUD 750) for an invited poster presentation at the Kingston AI Symposium 2026, Adelaide</p><span>2026</span></li>
+      <li><p><strong>HDR Rising Award</strong>, Macquarie University, Sydney</p><span>2026</span></li>
+      <li><p><strong>Australian Government Research Training Program Scholarship (iRTP) and International Macquarie Research Excellence Scholarship (iMQRES)</strong>, stipend and tuition worth about AUD 155,700 for my PhD</p><span>2025–28</span></li>
+      <li><p><strong>Postgraduate Merit-based Scholarship</strong> (Year 1 &amp; 2, about USD 1,000), Jamia Hamdard</p><span>2021–22</span></li>
+      <li><p>Certificate of Participation, International Equanimity Olympiad</p><span>2015</span></li>
+      <li><p>Smart Kid General Knowledge Olympiad (State Rank 212, All India Rank 1393)</p><span>2011</span></li>
+      <li><p>Bronze Medal (Academics), Delhi English Academy School, New Delhi</p><span>2009</span></li>
+      <li><p>Certificate of Participation, Painting Competition</p><span>2008–09</span></li>
+      <li><p>Silver Medal (Sports), Greenway Modern School, New Delhi</p><span>2005</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================== REVIEWER ============================== -->
+<section id="reviewer" class="section">
+  <div class="wrap">
+    <p class="kicker">05 &middot; Reviewer</p>
+    <h2>Peer review</h2>
+    <p class="big-number"><span>101</span> reviews for 39 publications/grants &rarr; <a href="https://orcid.org/0000-0003-2140-9617" target="_blank" rel="noopener">see ORCID for more details</a></p>
+    <div class="two-col">
+      <div>
+        <h3 class="col-title">Conferences</h3>
+        <ul class="plain-list">
+          <li>Conference on Neural Information Processing Systems (NeurIPS) 2026, CORE A* &middot; <strong>Top Reviewer</strong></li>
+          <li>International Conference on Machine Learning (ICML), CORE A*</li>
+          <li>International Conference on Learning Representations (ICLR), CORE A*</li>
+          <li>AAAI Conference on Artificial Intelligence (AAAI), CORE A*</li>
+          <li>International Joint Conference on Artificial Intelligence (IJCAI), CORE A*</li>
+          <li>The Web Conference (WebConf), CORE A*</li>
+          <li>Empirical Methods in Natural Language Processing (EMNLP) 2026, CORE A* &middot; <strong>Outstanding Reviewer</strong></li>
+          <li>ACL Rolling Review (ARR), CORE A*</li>
+          <li>NAACL Industry Track, CORE A</li>
+          <li>EACL Industry Track, CORE A</li>
+          <li>International Joint Conference on Neural Networks (IJCNN), CORE B</li>
         </ul>
       </div>
-      <!-- navbar tabs ends -->
-    </div>
-  </header>
-  <!-- header ends here -->
-
-  <main>
-    <!-- hamburger -->
-    <div class="hamburger" id="hamburger" data-aos="fade">
-      <div class="hamburgerbase">
-        <button id="hamburger-button" onclick="hamburgerMenu()" tabindex="0" aria-label="Menu Button">
-          <span class="burger-bar" id="burger-bar1"></span>
-          <span class="burger-bar" id="burger-bar2"></span>
-          <span class="burger-bar" id="burger-bar3"></span>
-        </button>
-      </div>
-    </div>
-    <!-- hamburger -->
-    <div class="mobiletogglemenu" id="mobiletogglemenu">
-      <ul class="mobile-navbar-tabs-ul" id="mobile-ul">
-        
-
-        <li id="aboutme-mobile-tab" class="mobile-navbar-tabs-li about" onclick="hidemenubyli()">
-          <a href="#about" tabindex="0" aria-label="about menu button">
-            &#60;/AboutMe&#62;
-          </a>
-        </li>
-        <li id="education-mobile-tab" class="mobile-navbar-tabs-li education" onclick="hidemenubyli()">
-          <a href="#education" tabindex="0" aria-label="education menu button">
-            &#60;/Education&#62;
-          </a>
-        </li>
-        <li id="experience-mobile-tab" class="mobile-navbar-tabs-li experience" onclick="hidemenubyli()">
-          <a href="#experience" tabindex="0" aria-label="experience menu button">
-            &#60;/Experience&#62;
-          </a>
-        </li>
-        
-        <li id="publications-mobile-tab" class="publications-navbar-tabs-li reviewer" onclick="hidemenubyli()">
-          <a href="#publications-dropdown" tabindex="0" aria-label="publications menu button">
-            &#60;/Publications&#62;
-          </a>
-        </li>
-
-        <li id="reviewer-mobile-tab" class="mobile-navbar-tabs-li reviewer" onclick="hidemenubyli()">
-          <a href="#reviewer" tabindex="0" aria-label="reviewer menu button">
-            &#60;/Reviewer&#62;
-          </a>
-        </li>
-        <li id="Certification-mobile-tab" class="mobile-navbar-tabs-li Certification" onclick="hidemenubyli()">
-          <a href="#Certification" tabindex="0" aria-label="Certification menu button">
-            &#60;/Certifications&#62;
-          </a>
-        </li>
-        <li id="honours&awards-mobile-tab" class="mobile-navbar-tabs-li honours&awards" onclick="hidemenubyli()">
-          <a href="#honours&awards" tabindex="0" aria-label="honours&awards menu button">
-            &#60;/Honours & Awards&#62;
-          </a>
-        </li>
-       
-      </ul>
-    </div>
-    <!-- mobile toggle menu ends -->
-
-    <section class="landing-page-container" id="home">
-      <div class="blob"></div>
-
-      <div class="text-content">
-        <article id="hello-friend" data-aos="fade-up" data-aos-delay="0">
-          <p class="jello">H</p>
-          <p class="jello">e</p>
-          <p class="jello">l</p>
-          <p class="jello">l</p>
-          <p class="jello">o</p>
-          <p class="jello">(</p>
-          <p class="jello">)</p>
-          <p class="jello">;</p>
-          &nbsp;
-          <p class="jello">I</p>
-          <p class="jello">'</p>
-          <p class="jello">m</p>
-        </article>
-        <article id="name" data-aos="fade-up" data-aos-delay="200">
-          <p class="jello">G</p>
-          <p class="jello">a</p>
-          <p class="jello">u</p>
-          <p class="jello">t</p>
-          <p class="jello">a</p>
-          <p class="jello">m</p>
-          &nbsp;
-          <p class="jello">K</p>
-          <p class="jello">a</p>
-          <p class="jello">s</p>
-          <p class="jello">h</p>
-          <p class="jello">y</p>
-          <p class="jello">a</p>
-          <p class="jello">p</p>
-          <p class="jello">.</p>
-      </article>
-        <article id="work" data-aos="fade-up" data-aos-delay="400">
-          <!-- First Word: "Optimizing," -->
-          <div>
-            <p class="jello">O</p>
-            <p class="jello">p</p>
-            <p class="jello">t</p>
-            <p class="jello">i</p>
-            <p class="jello">m</p>
-            <p class="jello">i</p>
-            <p class="jello">z</p>
-            <p class="jello">i</p>
-            <p class="jello">n</p>
-            <p class="jello">g</p>
-            <p class="jello">,</p>
-          </div>
-          <!-- Second Word: "Innovating," -->
-          <div>
-            <p class="jello">I</p>
-            <p class="jello">n</p>
-            <p class="jello">n</p>
-            <p class="jello">o</p>
-            <p class="jello">v</p>
-            <p class="jello">a</p>
-            <p class="jello">t</p>
-            <p class="jello">i</p>
-            <p class="jello">n</p>
-            <p class="jello">g</p>
-            <p class="jello">,</p>
-          </div>
-          <!-- Third Word: "and" -->
-          <div>
-            <p class="jello">a</p>
-            <p class="jello">n</p>
-            <p class="jello">d</p>
-          </div>
-          <!-- Fourth Word: "Inspiring." -->
-          <div>
-            <p class="jello">I</p>
-            <p class="jello">n</p>
-            <p class="jello">s</p>
-            <p class="jello">p</p>
-            <p class="jello">i</p>
-            <p class="jello">r</p>
-            <p class="jello">i</p>
-            <p class="jello">n</p>
-            <p class="jello">g</p>
-            <p class="jello">.</p>
-          </div>
-          
-        </article>
- 
+      <div>
+        <h3 class="col-title">Journals</h3>
+        <div class="chips">
+          <span class="chip">Journal of Big Data</span><span class="chip">Engineering Applications of Artificial Intelligence</span><span class="chip">Complex &amp; Intelligent Systems</span><span class="chip">International Journal of Machine Learning and Cybernetics</span><span class="chip">Geo-spatial Information Science</span><span class="chip">Computers &amp; Electrical Engineering</span><span class="chip">Image &amp; Vision Computing</span><span class="chip">Scientific Reports</span><span class="chip">Frontiers in Environmental Science</span><span class="chip">BMC Medical Informatics and Decision Making</span><span class="chip">Computing</span><span class="chip">Pattern Recognition Letters</span><span class="chip">International Journal of Information Security</span><span class="chip">International Journal of Computational Intelligence Systems</span><span class="chip">The Journal of Supercomputing</span><span class="chip">Mitigation and Adaptation Strategies for Global Change</span><span class="chip">Frontiers in Sustainable Cities</span><span class="chip">Natural Language Engineering</span><span class="chip">Discover Computing</span><span class="chip">Future Generation Computer Systems</span><span class="chip">IEEE Geoscience and Remote Sensing Letters</span><span class="chip">Journal of Experimental &amp; Theoretical AI</span><span class="chip">Behaviour &amp; Information Technology</span><span class="chip">International Journal of Agricultural Sustainability</span><span class="chip">Online Social Networks and Media</span><span class="chip">Systems and Soft Computing</span><span class="chip">Intelligent Systems with Applications</span><span class="chip">Discover Applied Sciences</span><span class="chip">Applied Economics Letters</span><span class="chip">Applied AI Letters</span><span class="chip">Multimedia Tools &amp; Applications</span><span class="chip">Discover Artificial Intelligence</span>
         </div>
-        <!-- Container that holds all buttons -->
-<div class="contact-btn-div" style="display: flex; gap: 20px; align-items: center;">
-  
-  <!-- "Let's Talk!" Button -->
-  <a href="mailto:gautamgsk.gsk@gmail.com" tabindex="-1">
-    <button class="letsTalkBtn">
-      <p class="letsTalkBtn-text">Let's Talk!</p>
-      <span class="letsTalkBtn-BG"></span>
-    </button>
-  </a>
-
-  <!-- Scholar Button -->
-  <a href="https://scholar.google.com/citations?hl=en&user=p8cdsVoAAAAJ" target="_blank" tabindex="-1">
-    <button class="letsTalkBtn">
-      <!-- Icon (SVG or PNG) -->
-     <img 
-        src="src/svg/googlescholar.svg" 
-        alt="Scholar Icon" 
-        style="width: 20px; height: 20px;"
-      /> 
-      <!-- Text -->
-      <p class="letsTalkBtn-text">Scholar</p>
-      <!-- Gradient Background Span -->
-      <span class="letsTalkBtn-BG"></span>
-    </button>
-  </a>
-
-  <!-- ORCID Button -->
-  <a href="https://orcid.org/0000-0003-2140-9617" target="_blank" tabindex="-1">
-    <button class="letsTalkBtn">
-      <img 
-        src="src/svg/orcid.svg" 
-        alt="ORCID Icon" 
-        style="width: 20px; height: 20px;"
-      />
-      <p class="letsTalkBtn-text">ORCID</p>
-      <span class="letsTalkBtn-BG"></span>
-    </button>
-  </a>
-
-  <!-- LinkedIn Button (Inline SVG example) -->
-  <a href="https://www.linkedin.com/in/gautam-kashyap-48021b159/" target="_blank" tabindex="-1">
-    <button class="letsTalkBtn">
-      <svg viewBox="0 0 128 128" style="width: 20px; height: 20px;">
-        <path d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3zM39.17 107H21.06V48.73h18.11zm-9-66.21a10.5 10.5 0 1110.49-10.5 10.5 10.5 0 01-10.54 10.48zM107 107H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53V48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75z"></path>
-      </svg>
-      <p class="letsTalkBtn-text">LinkedIn</p>
-      <span class="letsTalkBtn-BG"></span>
-    </button>
-  </a>
-
-</div>
-         
-       
-     
-    </section>
-    <!-- landing page ends here -->
-    <section class="about-section-container" id="about" data-aos="fade-up">
-      <div class="about-section">
-        <div class="section-heading">
-          <h2 class="section-heading-article" tabindex="0" aria-label="About me heading">
-            &#60;/AboutMe&#62;
-          </h2>
-          <p class="sectionHeadingP"></p>
-        </div>
-
-        <div class="info-dp-section">
-          <div class="about-info">
-            <p tabindex="0">
-              Currently, a PhD student at Macquarie University (Sydney, Australia), Gautam is passionate about innovation and solving real-world challenges through cutting-edge technologies. 
-              In his PhD journey, Gautam is driven by the potential of LLM alignment to create socially beneficial AI systems that are robust, explainable, and aligned with human values. 
-              This research intersects with his ongoing interests in machine learning applications, secure computing, and metaheuristic optimization, paving the way for impactful contributions in AI ethics, multimodal systems, and practical AI adoption in critical fields.
-            </p>
-            <br />
-            <p tabindex="0">
-              Born and raised in New Delhi, India, he has always demonstrated a strong inclination toward learning and self-improvement. 
-              His entrepreneurial mindset and creative problem-solving approach drive him to seek unconventional solutions to complex optimization problems, particularly in the realms of metaheuristic optimization and explainable AI. 
-              Gautam earned a Bachelor's degree in Computer Science with the highest GPA in his class and completed a Master's degree in Computer Applications. 
-              His Master’s thesis on optimizing Artificial Neural Network (ANN) training using metaheuristics was published, reflecting his exceptional research capabilities.
-              With a diverse portfolio of publications, his work has been featured in SCI, ESCI, and Scopus-indexed journals Additionally, he has co-authored several book chapters published by CRC Press and Springer. 
-              His innovative methodologies have been presented at high-impact conferences such as ICASSP (IEEE), EUSIPCO (IEEE), Interspeech, and NAACL, reflecting his contributions to machine learning applications and multimodal analysis.
-            </p>
-             <!-- Resume button -->
-      <button class="resume-btn" id="resume-btn" onclick="openURL()">
-        <div class="sign">
-          <svg viewBox="0 0 640 512">
-            <path
-              d="M144 480C64.5 480 0 415.5 0 336c0-62.8 40.2-116.2 96.2-135.9c-.1-2.7-.2-5.4-.2-8.1c0-88.4 71.6-160 160-160c59.3 0 111 32.2 138.7 80.2C409.9 102 428.3 96 448 96c53 0 96 43 96 96c0 12.2-2.3 23.8-6.4 34.6C596 238.4 640 290.1 640 352c0 70.7-57.3 128-128 128H144zm79-167l80 80c9.4 9.4 24.6 9.4 33.9 0l80-80c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-39 39V184c0-13.3-10.7-24-24-24s-24 10.7-24 24V318.1l-39-39c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9z" />
-          </svg>
-        </div>
-
-        <div class="text">Resume</div>
-      </button>
-          </div>
-
-          <div class="dp" data-aos="fade-up">
-            <img src="src/png/dp1.jpg" alt="Gautam Siddharth Kashyap" tabindex="0" aria-label="image of gautam" />
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- about section ends  -->
-
-    
-
-    <section class="education-section-container" id="education">
-  <div class="section-heading" data-aos="fade-up">
-    <h2 class="section-heading-article" tabindex="0" aria-label="My Education starts from here">
-      &#60;/Education&#62;
-    </h2>
-    <p class="sectionHeadingP"></p>
-  </div>
-
-  <!-- Reusing the same certification list styles -->
-  <div class="certification-list">
-    <!-- Education 1 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Master of Computer Applications (MCA), Jamia Hamdard, New Delhi, India
-      </h3>
-    </div>
-
-    <!-- Education 2 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        BSc Computer Science, Jamia Hamdard, New Delhi, India
-      </h3>
-    </div>
-
-    <!-- Education 3 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Certificate in Software Testing, TTE Delhi (WCSC), New Delhi, India
-      </h3>
-    </div>
-
-    <!-- Education 4 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        A-Levels/12th CBSE Board, Vandana International School, New Delhi, India
-      </h3>
-    </div>
-
-    <!-- Education 5 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        O-Levels/10th CBSE Board, Vandana International School, New Delhi, India
-      </h3>
-    </div>
-  </div>
-</section>
-
-
-    
-
-<section class="experience-section-container" id="experience">
-  <div class="section-heading" data-aos="fade-up">
-    <h2 class="section-heading-article" tabindex="0" aria-label="Experience">
-      &#60;/Experience&#62;
-    </h2>
-    <p class="sectionHeadingP"></p>
-  </div>
-
-  <!-- Reusing the same certification list for Experience items -->
-  <div class="certification-list">
-    <!-- Experience 1 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Research Assistant, Tech Mahindra (Americas) Inc., Texas, USA - (Remotely)
-      </h3>
-    </div>
-    
-    <!-- Experience 2 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Research Assistant, Microsoft Inc., Texas, USA - (Remotely)
-      </h3>
-    </div>
-    
-    <!-- Experience 3 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Research Assistant, IIIT Delhi, New Delhi, India - (Full Time)
-      </h3>
-    </div>
-    
-    <!-- Experience 4 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Freelance Researcher, Upwork
-      </h3>
-    </div>
-    
-    <!-- Experience 5 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Research Assistant, University of Stirling, Stirling, UK - (Remotely)
-      </h3>
-    </div>
-    
-    <!-- Experience 6 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Intern Computer Programmer, Grahlaxmi International, New Delhi, India - (Part-time)
-      </h3>
-    </div>
-    
-    <!-- Experience 7 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Intern Web Developer, Recon AppMagic Pvt. Ltd, New Delhi, India - (Full-time)
-      </h3>
-    </div>
-  </div>
-</section>
-
-   
-   <section class="certifications-section" id="publications-dropdown">
-  <!-- Section Heading -->
-  <div class="section-heading" data-aos="fade-up">
-    <h2 class="section-heading-article" tabindex="0" aria-label="publications menu">
-      &#60;/Publications&#62;
-    </h2>
-    <p class="sectionHeadingP"></p>
-  </div>
-
-  <!-- Dropdown List -->
-  <div class="certification-list">
-    <!-- SCI‑Indexed -->
-    <div class="pub-box" data-aos="fade-up">
-      <h3 class="certification-title" id="SCI-Indexed">
-        SCI‑Indexed
-      </h3>
-      <ol>
-        <li>
-          Liyun Gong, Pandey Shourya Prasad, Chan Chi Leung, Gautam Siddharth Kashyap, Syed Waqar Ahmed, Ayush Singh, Shina Samuel Kolawole, Ifeoma Ochi, Miao Yu, Saeid Pourroostaei Ardakani, Ross Clifford and Xujiong Ye, Innovative Spatial-Temporal Attention Network (STAN) for Skeleton-Based Timed-Up-and-Go Analysis to Stratify Lower Back Pain Severity with Monocular RGB Camera, IEEE Transactions on Neural Systems and Rehabilitation Engineering (IEEE), 2024 (Under Review).
-        </li>
-        <li>
-          Gautam Siddharth Kashyap, Md Tabrez Nafis, and Samar Wazir, Optimizing Artificial Neural Network Training using Metaheuristics: A Comparative Study of Particle Swarm Optimization, Genetic Algorithms, and Particle Swarm Optimization-Stochastic Gradient Descent, Sadhana (Springer), 2024 (Under Review).
-        </li>
-        <li>
-          Gautam Siddharth Kashyap*, Karan Malik, Samar Wazir, and Alexender E.I. Brownlee, Optimization of the rectangle area inside a concave polygon using PSO and Tabu Search, Soft Computing (Springer), 2024 (Under Review).
-        </li>
-        <li>
-          Gautam Siddharth Kashyap*, Deepakshi Mahajan, Orchid Chetia Phukan, Ankit Kumar, Alexender E.I. Brownlee, and Jiechao Gao, From Simulations to Reality: Enhancing Multi-Robot Exploration for Urban Search and Rescue, Journal of Supercomputing (Springer), 2023 (Under Review). Available at <a href="https://arxiv.org/abs/2311.16958" target="_blank">https://arxiv.org/abs/2311.16958</a> (Preprint).
-        </li>
-        <li>
-          Gautam Siddharth Kashyap*, Karan Malik, Samar Wazir, and Rizwan Khan, “Using Machine Learning to Quantify the Multimedia Risk Due to Fuzzing,” Multimedia Tools and Applications (Springer), 2021. <a href="https://doi.org/10.1007/s11042-021-11558-9" target="_blank">https://doi.org/10.1007/s11042-021-11558-9</a>
-        </li>
-      </ol>
-    </div>
-
-    <!-- ESCI‑Indexed -->
-    <div class="pub-box" data-aos="fade-up">
-      <h3 class="certification-title" id="ESCI-Indexed">
-        ESCI‑Indexed
-      </h3>
-      <ol>
-        <li>
-          Pravneet Kaur, Gautam Siddharth Kashyap*, Ankit Kumar, Md Tabrez Nafis, Sandeep Kumar, and Vikrant Shokeen, From Text to Transformation: A Comprehensive Review of Large Language Models' Versatility, Discover Sustainability (Springer), 2024 (Under Review). Available at <a href="https://arxiv.org/abs/2402.16142" target="_blank">https://arxiv.org/abs/2402.16142</a> (Preprint).
-        </li>
-        <li>
-          Samar Wazir, Gautam Siddharth Kashyap*, and Parag Saxena, MLOps: A review, Discover Sustainability (Springer), 2023 (Under Review). Available at <a href="https://arxiv.org/abs/2308.10908" target="_blank">https://arxiv.org/abs/2308.10908</a> (Preprint).
-        </li>
-        <li>
-          Fares Alharbi, Gautam Siddharth Kashyap*, and Budoor Allehyani, Automated Ruleset Generation for HTTPS Everywhere: Challenges, Implementation, and Insights, International Journal of Information Security and Privacy (IGI Global), 2024. <a href="http://doi.org/10.4018/IJISP.347330" target="_blank">http://doi.org/10.4018/IJISP.347330</a>
-        </li>
-        <li>
-          Fares Alharbi, and Gautam Siddharth Kashyap*, Empowering Network Security through Advanced Analysis of Malware Samples: Leveraging System Metrics and Network Log Data for Informed Decision-Making, International Journal of Networked and Distributed Computing (Springer), 2024. <a href="https://doi.org/10.1007/s44227-024-00032-1" target="_blank">https://doi.org/10.1007/s44227-024-00032-1</a>
-        </li>
-      </ol>
-    </div>
-
-    <!-- SCOPUS‑Indexed -->
-    <div class="pub-box" data-aos="fade-up">
-      <h3 class="certification-title" id="SCOPUS-Indexed">
-        SCOPUS‑Indexed
-      </h3>
-      <ol>
-        <li>
-          Malvika Kanojia, Prerna Kamani, Gautam Siddharth Kashyap*, Shafaq Naz, Samar Wazir, and Abhishek Chauhan, Alternative Agriculture Land-Use Transformation Pathways by Partial-Equilibrium Agricultural Sector Model: A Mathematical Approach, International Journal of Information Technology (Springer), 2024. <a href="https://doi.org/10.1007/s41870-024-02158-5" target="_blank">https://doi.org/10.1007/s41870-024-02158-5</a>
-        </li>
-        <li>
-          Shafaq Naz, and Gautam Siddharth Kashyap*, Enhancing the Predictive Capability of a Mathematical Model for Pseudomonas Aeruginosa through Artificial Neural Networks, International Journal of Information Technology (Springer), 2024. <a href="https://doi.org/10.1007/s41870-023-01721-w" target="_blank">https://doi.org/10.1007/s41870-023-01721-w</a>
-        </li>
-        <li>
-          Nirmal Marwah, Vivek Kumar Singh, Gautam Siddharth Kashyap*, and Samar Wazir, An analysis of the robustness of UAV agriculture field coverage using multi-agent reinforcement learning, International Journal of Information Technology (Springer), 2023. <a href="https://doi.org/10.1007/s41870-023-01264-0" target="_blank">https://doi.org/10.1007/s41870-023-01264-0</a>
-        </li>
-      </ol>
-    </div>
-
-    <!-- Book Chapters -->
-    <div class="pub-box" data-aos="fade-up">
-      <h3 class="certification-title" id="Book-Chapters">
-        Book Chapters
-      </h3>
-      <ol>
-        <li>
-          Gautam Siddharth Kashyap*, Karan Malik, Samar Wazir, and Alexander E.I. Brownlee, Vehicle routing optimization for supply chain management system solved using the RWPSO approach, Optimization and Data Science in Supply Chain and Logistics: Towards Operational and Business Excellence (Volume 2) (Springer), 2024 (Under Review). Available at <a href="https://arxiv.org/abs/2306.02308" target="_blank">https://arxiv.org/abs/2306.02308</a> (Preprint).
-        </li>
-        <li>
-          Gautam Siddharth Kashyap*, Jatin Sohlot, Ayesha Siddiqui, Ramsha Siddiqui, Karan Malik, Samar Wazir, and Alexander E.I. Brownlee, Detection of facemask using deep learning methods: prevention of covid-19, Research Advances in Network Technologies (Volume 2) (CRC Press Taylor and Francis), 2024. <a href="https://doi.org/10.1201/9781003433958-11" target="_blank">https://doi.org/10.1201/9781003433958-11</a>
-        </li>
-        <li>
-          Gautam Siddharth Kashyap*, Ayesha Siddiqui, Ramsha Siddiqui, Karan Malik, Samar Wazir, and Alexander E.I. Brownlee, Prediction of suicidal risk using machine learning models, Research Advances in Intelligent Computing (Volume 2) (CRC Press Taylor and Francis), 2024. <a href="https://doi.org/10.1201/9781003433941-11" target="_blank">https://doi.org/10.1201/9781003433941-11</a>
-        </li>
-        <li>
-          Gautam Siddharth Kashyap*, Prerna Kamani, Malvika Kanojia, Samar Wazir, Karan Malik, Vinay Kumar Sehgal, and Rajkumar Dhakar, Revolutionizing Agriculture: A Comprehensive Review of Artificial Intelligence Techniques in Farming, Research Advances in Intelligent Computing (Volume 2) (CRC Press Taylor and Francis), 2024. <a href="https://doi.org/10.1201/9781003433941-6" target="_blank">https://doi.org/10.1201/9781003433941-6</a>
-        </li>
-        <li>
-          Samar Wazir, Gautam Siddharth Kashyap*, Karan Malik, and Alexander E.I. Brownlee, Predicting the Infection level of Covid-19 Virus Using Normal Distribution Based Approximation Model, Mathematical Modelling and Intelligent Control for Combating Pandemics (Springer), 2023. <a href="https://doi.org/10.1007/978-3-031-33183-1_5" target="_blank">https://doi.org/10.1007/978-3-031-33183-1_5</a>
-        </li>
-        <li>
-          Honey Habib, Gautam Siddharth Kashyap, Nazia Tabassum, and Md Tabrez Nafis, Stock Price Prediction using Artificial Intelligence based LSTM-Deep Learning Model, Artificial Intelligence and Blockchain in Cyber Physical Systems (CRC Press Taylor and Francis), 2023. <a href="https://doi.org/10.1201/9781003190301-6" target="_blank">https://doi.org/10.1201/9781003190301-6</a>
-        </li>
-
-      </ol>
-    </div>
-
-    <!-- Peer Reviewed Conferences -->
-    <div class="pub-box" data-aos="fade-up">
-      <h3 class="certification-title" id="Peer-Reviewed-Conferences">
-        Peer Reviewed Conferences
-      </h3>
-      <ol>
-        <li>
-          Liyun Gong, Miao Yu, Gautam Siddharth Kashyap, Sheldon Mccall, James Brown and Xujiong Ye, Innovate Spatial-Temporal Attention Network (STAN) for Accurate 3D Mice Pose Estimation with a Single Monocular RGB Camera, EUSIPCO (IEEE), 2024, Lyon, France. (Core Rank B). <a href="https://eurasip.org/Proceedings/Eusipco/Eusipco2024/pdfs/0000616.pdf" target="_blank">PDF</a>
-        </li>
-        <li>
-          Orchid Chetia Phukan, Gautam Siddharth Kashyap, Arun Balaji Buduru and Rajesh Sharma, Are Paralinguistic Representations all that is needed for Speech Emotion Recognition?, Interspeech, 2024, Kos Island, Greece (Core Rank A). <a href="https://doi.org/10.21437/interspeech.2024-2233" target="_blank">DOI</a>
-        </li>
-        <li>
-          Orchid Chetia Phukan, Gautam Siddharth Kashyap, Arun Balaji Buduru and Rajesh Sharma, Exploring Multilingual Pre-Trained Model Embeddings for Audio Deepfake, NAACL Findings, 2024, Mexico City, Mexico. (Core Rank A). <a href="https://doi.org/10.18653/v1/2024.findings-naacl.160" target="_blank">DOI</a>
-        </li>
-      </ol>
-    </div>
-  </div>
-</section>
-
-    <section class="reviewer-section-container" id="reviewer">
-  <div class="section-heading" data-aos="fade-up">
-    <h2 class="section-heading-article" tabindex="0" aria-label="Reviewer">
-      &#60;/Reviewer&#62;
-    </h2>
-    <p class="sectionHeadingP"></p>
-  </div>
-
-  <!-- Reusing the same certification list structure -->
-  <div class="certification-list">
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Journal of Big Data (Springer, SCI Indexed, IF = 10.835)
-      </h3>
-    </div>
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Complex &amp; Intelligent Systems (Springer, SCI Indexed, IF = 6.700)
-      </h3>
-    </div>
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        International Journal of Machine Learning and Cybernatics (Springer, SCI Indexed, IF = 6.400)
-      </h3>
-    </div>
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        BMC Medical Informatics and Decision Making (Springer, SCI Indexed, IF = 3.500)
-      </h3>
-    </div>
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        International Journal of Information Security (Springer, SCI Indexed, IF = 3.200)
-      </h3>
-    </div>
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        The Journal of Supercomputing (Springer, SCI Indexed, IF = 2.557)
-      </h3>
-    </div>
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Intelligent Systems with Applications (Elsevier, Scopus Indexed)
-      </h3>
-    </div>
-  </div>
-</section>
-
-    <section class="certifications-section" id="Certification">
-  <!-- Section Heading -->
-  <div class="section-heading" data-aos="fade-up">
-    <h2 class="section-heading-article" tabindex="0" aria-label="Certifications heading">
-      &#60;/Certifications&#62;
-    </h2>
-    <p class="sectionHeadingP"></p>
-  </div>
-
-  <!-- List of Certification Boxes -->
-  <div class="certification-list">
-    <!-- Certification 1 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Coursera Certificate – Neural Networks and Deep Learning (June 2023)
-      </h3>
-    </div>
-
-    <!-- Certification 2 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Coursera Certificate – Supervised Machine Learning: Regression and Classification (May 2023)
-      </h3>
-    </div>
-
-    <!-- Certification 3 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Coursera Certificate – Programming for Everybody (University of Michigan) (May 2023)
-      </h3>
-    </div>
-
-    <!-- Certification 4 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Coursera Certificate – Python Data Structures (University of Michigan) (May 2023)
-      </h3>
-    </div>
-
-    <!-- Certification 5 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Coursera Certificate – Using Databases with Python (University of Michigan) (May 2023)
-      </h3>
-    </div>
-
-    <!-- Certification 6 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Coursera Certificate – Using Python to Access Web Data (University of Michigan) (May 2023)
-      </h3>
-    </div>
-
-    <!-- Certification 7 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Coursera Certificate – Capstone: Retrieving, Processing and Visualizing Data with Python (May 2023)
-      </h3>
-    </div>
-
-    <!-- Certification 8 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Certificate for the Completion of Python Training, Spoken Tutorial IIT Bombay, New Delhi, India (February 2022)
-      </h3>
-    </div>
-
-    <!-- Certification 9 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Certificate of Participation for C and CPP, Spoken Tutorial IIT Bombay, New Delhi, India (March 2019)
-      </h3>
-    </div>
-
-    <!-- Certification 10 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        Training Certificate in English for Employability, British Council, New Delhi, India (Spring 2018)
-      </h3>
-    </div>
-
-    <!-- Certification 11 -->
-    <div class="certification-box" data-aos="fade-up">
-      <h3 class="certification-title">
-        PHP Workshop Certificate, APTRON, New Delhi, India (October 2018)
-      </h3>
-    </div>
-  </div>
-</section>
-    <section class="honours&awards-section-container" id="honours&awards">
-  <div class="honours&awards-section">
-    <div class="section-heading" data-aos="fade-up">
-      <h2 class="section-heading-article" tabindex="0" aria-label="Honors and Awards heading">
-        &#60;/Honors &amp; Awards&#62;
-      </h2>
-      <p class="sectionHeadingP"></p>
-    </div>
-
-    <div class="certification-list">
-      <!-- Honor 1 -->
-      <div data-aos="fade-up" class="certification-box">
-        <h3 class="certification-title">
-          Certificate of Participation in International Equanimity Olympiad – 2015
-        </h3>
-      </div>
-
-      <!-- Honor 2 -->
-      <div data-aos="fade-up" class="certification-box">
-        <h3 class="certification-title">
-          Smart Kid General Knowledge Olympiad – 2011 (State Rank -212, All India Rank 1393)
-        </h3>
-      </div>
-
-      <!-- Honor 3 -->
-      <div data-aos="fade-up" class="certification-box">
-        <h3 class="certification-title">
-          Bronze Medal (Academics) – Delhi English Academy School, New Delhi, India – 2009
-        </h3>
-      </div>
-
-      <!-- Honor 4 -->
-      <div data-aos="fade-up" class="certification-box">
-        <h3 class="certification-title">
-          Certificate of Participation in Painting Competition – 2008, 2009
-        </h3>
-      </div>
-
-      <!-- Honor 5 -->
-      <div data-aos="fade-up" class="certification-box">
-        <h3 class="certification-title">
-          Silver Medal (Sports) – Greenway Modern School, New Delhi, India – 2005
-        </h3>
       </div>
     </div>
   </div>
 </section>
 
-
-  </main>
-  <!-- main ends here -->
-
-  <footer id="footer">
-    <button class="fas" id="backtotopbutton" onclick="scrolltoTopfunction()">
-      <article aria-label="Back to top">&#8592;BACK TO TOP</article>
-    </button>
-    <div class="footer-background">
-      <div class="footer-blob"></div>
-    </div>
-    <div class="footer-foreground">
-      <div class="footercontainer">
-        <div class="social-media-container">
-          
-          <div class="logos">
-            <a href="https://www.instagram.com/gskgautam/" target="_blank" tabindex="0"
-              aria-label="My instagram"><svg viewBox="0 0 448 512" class="SocialHandle">
-                <path
-                  d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z" />
-              </svg></a>
-
-            <a href="https://www.linkedin.com/in/gautam-kashyap-48021b159/" target="_blank"
-              aria-label="My Linkdin"><svg class="SocialHandle" viewBox="0 0 448 512">
-                <path
-                  d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z" />
-              </svg></a>
-
-            <a href="https://github.com/gskgautam" target="_blank" aria-label="My github"><svg viewBox="0 0 496 512"
-                class="SocialHandle">
-                <path
-                  d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z" />
-              </svg></a>
-
-            <a href="mailto:gautamgsk.gsk@gmail.com" target="_blank" aria-label="My G mail"><svg id="GmailLogo"
-                viewBox="0 0 512 512">
-                <path
-                  d="M64 112c-8.8 0-16 7.2-16 16v22.1L220.5 291.7c20.7 17 50.4 17 71.1 0L464 150.1V128c0-8.8-7.2-16-16-16H64zM48 212.2V384c0 8.8 7.2 16 16 16H448c8.8 0 16-7.2 16-16V212.2L322 328.8c-38.4 31.5-93.7 31.5-132 0L48 212.2zM0 128C0 92.7 28.7 64 64 64H448c35.3 0 64 28.7 64 64V384c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V128z" />
-              </svg></a>
-          </div>
-        </div>
-        
-        <div class="footer-bottom">
-          <article>
-            Design & Built by Gautam Siddharth Kashyap
-            &#169; twentytwentyfive
-          </article>
-        </div>
+<!-- ============================== MEMBERSHIPS & CERTIFICATION ============================== -->
+<section id="memberships" class="section alt">
+  <div class="wrap">
+    <p class="kicker">06 &middot; Memberships &amp; Certification</p>
+    <h2>Professional development</h2>
+    <div class="two-col">
+      <div>
+        <h3 class="col-title">Professional Memberships</h3>
+        <ul class="plain-list">
+          <li>Association for Computing Machinery (ACM), Graduate Student Member</li>
+          <li>Association for Computational Linguistics (ACL), Professional</li>
+          <li>IEEE Geoscience and Remote Sensing Society, Graduate Student Member</li>
+          <li>Institute of Electrical and Electronics Engineers (IEEE), Graduate Student Member</li>
+          <li>IEEE Young Professionals, Member</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="col-title">Certification</h3>
+        <ul class="plain-list dated">
+          <li><span>Neural Networks and Deep Learning, Coursera</span><time>Jun 2023</time></li>
+          <li><span>Supervised Machine Learning: Regression and Classification, Coursera</span><time>May 2023</time></li>
+          <li><span>Programming for Everybody, University of Michigan (Coursera)</span><time>May 2023</time></li>
+          <li><span>Python Data Structures, University of Michigan (Coursera)</span><time>May 2023</time></li>
+          <li><span>Using Databases with Python, University of Michigan (Coursera)</span><time>May 2023</time></li>
+          <li><span>Using Python to Access Web Data, University of Michigan (Coursera)</span><time>May 2023</time></li>
+          <li><span>Capstone: Retrieving, Processing and Visualizing Data with Python (Coursera)</span><time>May 2023</time></li>
+          <li><span>Python Training, Spoken Tutorial IIT Bombay</span><time>Feb 2022</time></li>
+          <li><span>C and CPP, Spoken Tutorial IIT Bombay</span><time>Mar 2019</time></li>
+          <li><span>PHP Workshop, APTRON, New Delhi</span><time>Oct 2018</time></li>
+          <li><span>English for Employability, British Council, New Delhi</span><time>2018</time></li>
+        </ul>
       </div>
     </div>
-  </footer>
-  <!-- footer ends here -->
+  </div>
+</section>
 
-  <script src="main.js"></script>
+<!-- ============================== ABOUT / CONTACT ============================== -->
+<section id="about" class="section">
+  <div class="wrap about">
+    <div class="avatar" aria-hidden="true">GSK</div>
+    <div>
+      <p class="kicker">07 &middot; Contact</p>
+      <h2>Let's talk alignment</h2>
+      <p>I'm a PhD researcher in Computer Science at Macquarie University and a 2026 Google PhD Fellow. I care about language technology that is trustworthy, socially responsible and useful in the real world.</p>
+      <p>Open to research collaborations, internships and speaking invitations.</p>
+      <div class="contact" id="contact">
+        <a class="btn primary" href="mailto:gautam.kashyap@hdr.mq.edu.au">Email me</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=p8cdsVoAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="btn" href="https://orcid.org/0000-0003-2140-9617" target="_blank" rel="noopener">ORCID</a>
+        <a class="btn" href="https://github.com/gskgautam" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/gautam-kashyap-48021b159/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://researchers.mq.edu.au/en/persons/gautam-siddharth-kashyap" target="_blank" rel="noopener">Macquarie profile</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
 
-  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-  <script>
-    AOS.init();
-  </script>
+<footer class="footer">
+  <p>&copy; <span id="year">2026</span> Gautam Siddharth Kashyap &middot; Sydney, Australia &middot; Publications on <a href="https://scholar.google.com/citations?user=p8cdsVoAAAAJ">Google Scholar</a>.</p>
+</footer>
 
-  <script>
-    function openURL() {
-      var url = "src/pdf/CV1_GSK.pdf";
+<!-- ============================== DOCK ============================== -->
+<nav class="dock" aria-label="Sections">
+  <a href="#home" class="active"><span class="dock-dot"></span>Home</a>
+  <a href="#education">Education</a>
+  <a href="#work">Experience</a>
+  <a href="#research">Research</a>
+  <a href="#honours">Honours</a>
+  <a href="#reviewer">Reviewer</a>
+  <a href="#about">Contact</a>
+  <a class="dock-cv" href="cv.pdf" target="_blank" rel="noopener" id="cv-link">CV ↗</a>
+</nav>
 
-      window.open(url, "_blank");
-    }
-  </script>
-
-  <script>
-    const cursorInner = document.getElementById("cursor-inner");
-    const cursorOuter = document.getElementById("cursor-outer");
-    const links = document.querySelectorAll("a,label,button");
-
-    document.addEventListener("mousemove", function (e) {
-      const posX = e.clientX;
-      const posY = e.clientY;
-
-      cursorInner.style.left = `${posX}px`;
-      cursorInner.style.top = `${posY}px`;
-
-      // cursorOuter.style.left = `${posX}px`;
-      // cursorOuter.style.top = `${posY}px`;
-
-      cursorOuter.animate(
-        {
-          left: `${posX}px`,
-          top: `${posY}px`,
-        },
-        { duration: 500, fill: "forwards" }
-      );
-
-      links.forEach((link) => {
-        link.addEventListener("mouseenter", () => {
-          cursorInner.classList.add("hover");
-          cursorOuter.classList.add("hover");
-        });
-        link.addEventListener("mouseleave", () => {
-          cursorInner.classList.remove("hover");
-          cursorOuter.classList.remove("hover");
-        });
-      });
-    });
-  </script>
-
+<script src="app.js" defer></script>
 </body>
-
 </html>

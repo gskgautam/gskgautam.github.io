@@ -1,4 +1,4 @@
 User-agent: *
-Disallow:
+Allow: /
 
-Sitemap: https://vinodjangid.site/sitemap.xml
+Sitemap: https://gskgautam.github.io/sitemap.xml
