@@ -51,7 +51,7 @@
   var focusX = 800, shownX = null, panRaf = null;
   function sceneBox() {
     var a = hero.clientWidth / hero.clientHeight;
-    var h = Math.min(1600, Math.max(900, 1400 / a));
+    var h = Math.min(1600, Math.max(1060, 1400 / a));
     var w = Math.min(1600, h * a);
     var x = Math.max(0, Math.min(1600 - w, focusX - w / 2));
     return { x: x, y: 900 - h, w: w, h: h };
