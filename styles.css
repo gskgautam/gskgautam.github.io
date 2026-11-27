@@ -5,7 +5,7 @@
 
 :root {
   --font-display: "Fraunces", Georgia, "Times New Roman", serif;
-  --font-body: var(--font-display);
+  --font-body: "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: var(--font-display);
   --radius: 18px;
   --dock-h: 58px;
@@ -47,7 +47,7 @@ html[data-theme="night"] {
 html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 body {
   margin: 0; background: var(--bg); color: var(--ink);
-  font: 400 17px/1.65 var(--font-body);
+  font: 400 16.5px/1.7 var(--font-body);
   -webkit-font-smoothing: antialiased;
   transition: background-color .6s var(--ease), color .6s var(--ease);
 }
