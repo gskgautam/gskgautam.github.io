@@ -205,7 +205,7 @@ html[data-theme="night"] .theme-icon { background: #f6c445; box-shadow: 0 0 0 3p
 .awards li p { margin: 0; flex: 1; }
 .awards li strong { color: var(--ink); font-weight: 700; }
 .awards li span { font: 500 12px var(--font-mono); color: var(--muted); white-space: nowrap; }
-.awards li.star strong::before { content: "★ "; color: #e0a92a; }
+.awards li.star p::before { content: "★ "; color: #e0a92a; }
 .big-number { margin: 0 0 10px; color: var(--muted); font-size: 1.1rem; }
 .big-number span { font: 700 3rem/1 var(--font-display); color: var(--accent); margin-right: 8px; vertical-align: -6px; }
 .sub { font: 500 12px var(--font-mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 22px 0 8px; }
